@@ -16,7 +16,7 @@ function stopWarningLoop() {
 module.exports = { 
   config: { 
     name: "warning", 
-    aliases: ["warnalert"warning], 
+    aliases: ["warnalert"], 
     version: "1.1.0", 
     author: "Rafsan", 
     countDown: 5, 
